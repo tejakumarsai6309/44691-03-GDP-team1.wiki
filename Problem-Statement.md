@@ -1,4 +1,5 @@
 ## **Problem Statement**
+A problem statement is like a map that shows you where you're starting from and where you want to go. It's a clear explanation of what issue or challenge you're facing and why it's important to solve it. Think of it as the first step in solving a problem, helping you understand what needs to be fixed or improved.
 
 ### **Inventory Management Inefficiencies:**
 The task management system that the client uses is not particularly effective in assisting users in creating, assigning, organizing, and monitoring tasks. People struggle to effectively organise their tasks as a result, and as a result, they frequently don't know who is responsible for what or when a work is due. It becomes disorganized and unclear, much as when you try to play a game without clear instructions.
