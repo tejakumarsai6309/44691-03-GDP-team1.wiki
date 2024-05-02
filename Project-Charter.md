@@ -19,5 +19,5 @@ TaskMaster will do a bunch of things to solve these problems:
 - **Real-Time Updates:** Changes made on one device will show up instantly on others.
 - **Security:** Your data will be safe with strong login and encryption.
 - **Database:** It'll use either a standard or a flexible type of database, depending on what's best for the application.
-### Optional Requirements
+#### Optional Requirements
 - **Collaboration:** Work together with your team by assigning tasks and leaving comments.
