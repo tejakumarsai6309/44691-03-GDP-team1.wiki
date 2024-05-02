@@ -5,15 +5,9 @@ Functional Requirements List
 - Create tasks based on user input.
 - Assign tasks to specific users or teams.
 - Prioritize tasks according to user-defined criteria.
-- Ensure high availability to users, minimizing downtime.
-- Scale to accommodate an increasing number of users without performance degradation.
-- Be responsive and accessible across web. 
-- Authenticate users securely.
-- Authorize user access to system features and data.
+- Secure user authentication and authorization.
 - Store and retrieve task data securely.
-- Ensure secure authentication and session management for user accounts.
 - Provide a clean and intuitive user interface for easy navigation and task management.
-- Utilize MySQL database for efficient storage and retrieval of task data.
 - Offer tasks lists, filter and search functionality.
 
 **The system SHOULD:**
@@ -24,5 +18,5 @@ Functional Requirements List
 **The system MAY:**
 - Allow team members to collaborate on tasks by sharing updates and comments.
 - Set deadlines for tasks based on user input.
-- Encrypt sensitive data to protect user privacy and confidentiality.
 - Send reminders to users about upcoming task deadlines.
+
