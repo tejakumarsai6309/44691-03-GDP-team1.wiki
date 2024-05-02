@@ -14,7 +14,6 @@ TaskMaster will do a bunch of things to solve these problems:
 - **Collaboration:** Work together with your team by assigning tasks and leaving comments.
 - **Reliability:** The app will always be available and work well.
 - **Scalability:** It'll grow as more people use it without slowing down.
-- **Cross-Platform:** It'll work on both computers and look good on both.
 - **Easy to Use:** The app will be simple and intuitive to use, with filters and search to find tasks quickly.
 - **Calendar View:** You can see tasks on a calendar to plan better.
 - **Backend Stuff:** The behind-the-scenes stuff like user accounts and data storage will be secure and reliable.
