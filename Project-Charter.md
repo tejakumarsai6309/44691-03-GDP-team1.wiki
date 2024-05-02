@@ -1,1 +1,4 @@
 Project Charter
+
+
+1.Brief Summary of the Problem:  TaskMaster is a standout task management application designed for individuals and teams, boasting an intuitive interface and comprehensive features. It simplifies workload organization through customizable task lists and categorization options. With seamless cross-platform compatibility, users can access TaskMaster from web, and desktop devices, promoting productivity from anywhere. For teams, collaboration is enhanced with shared tasks and real-time communication features. Deadline management tools, task prioritization, and progress tracking ensure efficient project management. Customization options cater to individual workflows, while integration with third-party tools expands functionality. In summary, TaskMaster is a versatile solution empowering users to achieve their goals efficiently.
