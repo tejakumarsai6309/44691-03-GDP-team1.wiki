@@ -1,10 +1,10 @@
 # Project Charter: TaskMaster
 
 ## 1. Brief Summary of the Problem:
-TaskMaster is a standout task management application designed for individuals and teams, boasting an intuitive interface and comprehensive features. It simplifies workload organization through customizable task lists and categorization options. With seamless cross-platform compatibility, users can access TaskMaster from web, and desktop devices, promoting productivity from anywhere. For teams, collaboration is enhanced with shared tasks and real-time communication features. Deadline management tools, task prioritization, and progress tracking ensure efficient project management. Customization options cater to individual workflows, while integration with third-party tools expands functionality. In summary, TaskMaster is a versatile solution empowering users to achieve their goals efficiently.
+TaskMaster app for managing tasks, whether you're working alone or with a team. It's really easy to use and has lots of cool features. You can make lists for your tasks, organize them how you like, and even share them with your team. It works on computers and phones, so you can use it anywhere. Plus, it reminds you of deadlines, helps you figure out what to do first, and tracks your progress. You can also customize it to fit your way of working, and it works with other apps too. Basically, TaskMaster makes it easy to get stuff done!
 
 ## 2. Motivation for Solving the Problem:
-When it comes to productivity, TaskMaster is like a superhero. It exists to simplify the process of handling chores. Envision possessing a miraculous instrument that facilitates organizing your work, prioritizing them, and collaborating with others with ease. Workflow improves, team communication is facilitated, and you are less likely to overlook crucial deadlines when you use TaskMaster. It is like to possessing a covert tool for managing tasks!
+It attempts to address the problems people have on a daily basis with task management. TaskMaster aims to improve productivity by providing an easy-to-use solution that streamlines job prioritizing, organizing, and collaboration. It guarantees that users may remain productive whether using a computer or a phone and solves the requirement for dependable access to task management tools, particularly as teams expand. TaskMaster aims to enable people and teams to effortlessly accomplish their objectives by providing a streamlined UI and crucial features such as real-time synchronization and reminders.
 
 ## 3. Required Functionality:
 TaskMaster will do a bunch of things to solve these problems:
@@ -14,7 +14,7 @@ TaskMaster will do a bunch of things to solve these problems:
 - **Collaboration:** Work together with your team by assigning tasks and leaving comments.
 - **Reliability:** The app will always be available and work well.
 - **Scalability:** It'll grow as more people use it without slowing down.
-- **Cross-Platform:** It'll work on both computers and phones, and look good on both.
+- **Cross-Platform:** It'll work on both computers and look good on both.
 - **Easy to Use:** The app will be simple and intuitive to use, with filters and search to find tasks quickly.
 - **Calendar View:** You can see tasks on a calendar to plan better.
 - **Backend Stuff:** The behind-the-scenes stuff like user accounts and data storage will be secure and reliable.
