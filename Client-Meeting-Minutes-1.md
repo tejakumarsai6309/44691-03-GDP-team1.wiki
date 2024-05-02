@@ -52,16 +52,16 @@
   
   
 - What are the key functionalities that need to be implemented in the Task Master application?
-  - Ans. The key functionalities include user registration and authentication, task creation, assignment, and tracking, task prioritization, deadline management.
+  -  The key functionalities include user registration and authentication, task creation, assignment, and tracking, task prioritization, deadline management.
   
 - Is this a web based or mobile based application?
-  - Ans. This is a web based application
+  - This is a web based application
   
 - What are the technologies that you have chosen to implement this project?
-  - Ans. The technologies we chosen are Java's Spring framework for backend development and for frontend we use HTML,CSS, Bootstrap and for database we use MySQL database.
+  - The technologies we chosen are Java's Spring framework for backend development and for frontend we use HTML,CSS, Bootstrap and for database we use MySQL database.
   
 - How do you implement User authentication and security?
-  - Ans. We implement user authentication and security using the Spring security framework.
+  -  We implement user authentication and security using the Spring security framework.
 
 ## 5. Action items: what have you decided you will show the client in your next meeting
 
