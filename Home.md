@@ -8,3 +8,5 @@
 
 ## [Project Charter](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Project-Charter)
 
+## [Functional Requirements](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Functional-Requirements-List)
+
