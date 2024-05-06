@@ -1,7 +1,7 @@
 ## Non-Functional Requirements:
 
 - Role-based access control to manage user permissions.
-- Database scalability to accommodate the growing volume of task data and users.
+- MySQL Database scalability to accommodate the growing volume of task data and users.
 - Encryption of sensitive task data to protect against unauthorized access.
 - Implementation of secure protocols for user authentication and session management.
 - Database scalability to accommodate the growing volume of task data and users.
