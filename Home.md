@@ -12,4 +12,5 @@
 
 ## [:chart_with_upwards_trend: Non-Functional Requirements](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Non%E2%80%90functional-Requirements-List)
 
+## [Modified Functional Requirements](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Modified-Functional-Requirements)
 
