@@ -70,9 +70,7 @@ Results: Users can quickly find and access relevant tasks, improving productivit
 
 Use Case 9: Calendar View for Task Management
 Objective: Provide users with a calendar view to visualize task deadlines and schedules for better planning and organization.
-
 Interactions:
-
 Users can switch to a calendar view to see tasks represented as events with corresponding deadlines.
 Task deadlines and due dates are displayed on the calendar, allowing users to identify and prioritize tasks based on their schedules.
 Users can drag and drop tasks on the calendar to reschedule or adjust deadlines as needed.
