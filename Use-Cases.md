@@ -10,7 +10,7 @@
 **Input:**
 - User-provided information: username or email, password.
 
-**System Functionality:**
+**Input Execution:**
 - Validate user-provided information.
 - Securely store user credentials.
 - Authenticate users securely during login.
@@ -31,7 +31,7 @@
 **Input:**
 - Task details: title, description, priority, deadline.
 
-**System Functionality:**
+**Input Execution:**
 - Validate task details.
 - Create a new task with specified attributes.
 
@@ -53,7 +53,7 @@
 - Assigned user(s).
 - Priority level.
 
-**System Functionality:**
+**Input Execution:**
 - Update task details with assigned user(s) and priority level.
 - Display task status as assigned.
 
@@ -72,7 +72,7 @@
 **Input:**
 - Selected task.
 
-**System Functionality:**
+**Input Execution:**
 - Retrieve task details from the database.
 - Display task details.
 
@@ -93,7 +93,7 @@
 - Selected task.
 - Updated task attributes: title, description, priority, deadline, assignee, status.
 
-**System Functionality:**
+**Input Execution:**
 - Validate updated task attributes.
 - Update task details.
 
@@ -114,7 +114,7 @@
 **Input:**
 - Selected task.
 
-**System Functionality:**
+**Input Execution:**
 - Prompt user for confirmation.
 - Remove task from the database.
 
@@ -134,7 +134,7 @@
 **Input:**
 - Selected task.
 
-**System Functionality:**
+**Input Execution:**
 - Retrieve task status and progress.
 - Provide real-time updates and notifications.
 
@@ -175,7 +175,7 @@
 **Input:**
 - Selected calendar view option.
 
-**System Functionality:**
+**Input Execution:**
 - Display tasks as events on the calendar.
 - Show task deadlines and due dates.
 
