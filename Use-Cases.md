@@ -51,3 +51,30 @@ Users initiate the deletion process by confirming their intent to delete the tas
 The system prompts users to confirm the deletion action to prevent accidental data loss.
 Upon confirmation, the system removes the task from the database, and users receive confirmation of the successful deletion.
 Results: Users can delete tasks that are no longer needed, keeping the task management system organized and clutter-free.
+
+Use Case 7: Task Tracking and Monitoring
+Objective: Enable users to track the progress of tasks and monitor their status in real-time.
+Interactions:
+Users can view the status of tasks, including pending, in progress, completed, or overdue.
+Real-time updates and notifications inform users of any changes or updates to tasks.
+Task progress can be monitored through intuitive visual indicators or progress bars.
+Results: Users can track the status and progress of tasks efficiently, ensuring timely completion and accountability.
+
+Use Case 8: Task Filtering and Search Functionality
+Objective: Enable users to filter and search for tasks based on various criteria for efficient task organization.
+Interactions:
+Users can filter tasks by attributes such as priority, status, assignee, and deadline.
+Advanced search functionality allows users to search for specific tasks using keywords or phrases.
+Filtering and search results are displayed in a structured and organized manner, facilitating easy navigation and access to relevant tasks.
+Results: Users can quickly find and access relevant tasks, improving productivity and task management efficiency.
+
+Use Case 9: Calendar View for Task Management
+Objective: Provide users with a calendar view to visualize task deadlines and schedules for better planning and organization.
+
+Interactions:
+
+Users can switch to a calendar view to see tasks represented as events with corresponding deadlines.
+Task deadlines and due dates are displayed on the calendar, allowing users to identify and prioritize tasks based on their schedules.
+Users can drag and drop tasks on the calendar to reschedule or adjust deadlines as needed.
+Results: Users can plan and manage tasks effectively using the calendar view, improving time management and productivity.
+
