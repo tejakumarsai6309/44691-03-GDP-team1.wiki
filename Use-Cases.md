@@ -182,3 +182,5 @@
 **Output:**
 - Visual representation of tasks on the calendar.
 - Enhanced planning and organization.
+
+![Use Case Diagram](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/UseCaseDiagram.png)
