@@ -41,6 +41,26 @@
 | Action    | TEXT                | Description of the action performed (e.g., task creation, assignment). |
 | Timestamp | DATETIME            | Timestamp indicating when the action occurred.     |
 
+### Relationships Between Tables:
+
+1. **Users Table**:
+   - One-to-Many Relationship with **Tasks Table**: One user can have many tasks assigned to them.
+   - One-to-Many Relationship with **Task Assignments Table**: One user can be assigned to many tasks.
+   - One-to-Many Relationship with **Sessions Table**: One user can have multiple sessions.
+
+2. **Tasks Table**:
+   - One-to-Many Relationship with **Task Assignments Table**: One task can have multiple assignments.
+
+3. **Task Assignments Table**:
+   - Many-to-One Relationship with **Users Table**: Many task assignments can be associated with one user.
+   - Many-to-One Relationship with **Tasks Table**: Many task assignments can be associated with one task.
+
+4. **Sessions Table**:
+   - Many-to-One Relationship with **Users Table**: Many sessions can be associated with one user.
+
+5. **Logs Table**:
+   - Many-to-One Relationship with **Users Table**: Many logs can be associated with one user.
+
 ### Initial Plans to Secure Data:
 
 1. **Access Restriction:**
