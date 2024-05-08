@@ -41,3 +41,35 @@
 | Action    | TEXT                | Description of the action performed (e.g., task creation, assignment). |
 | Timestamp | DATETIME            | Timestamp indicating when the action occurred.     |
 
+### Initial Plans to Secure Data:
+
+1. **Access Restriction:**
+   - Implement role-based access control (RBAC) to restrict access to certain features or data based on user roles. For example, team leaders might have access to additional administrative functions compared to team members.
+   - Ensure that sensitive operations, such as task assignment or user management, are only accessible to authorized team Leaders.
+
+2. **Encryption:**
+   - Utilize strong encryption algorithms (e.g., 128-bit AES) to encrypt sensitive data such as passwords before storing them in the database.
+   - Apply encryption techniques to protect communication between the client and server, especially when transmitting sensitive information like login credentials or task details.
+
+3. **Session Management:**
+   - Implement secure session management techniques to prevent session hijacking and unauthorized access.
+   - Utilize techniques such as session tokens, HTTPS protocol, and secure cookies to ensure the integrity and confidentiality of user sessions.
+   - Implement session timeout mechanisms to automatically log out users after a period of inactivity, reducing the risk of unauthorized access.
+
+4. **Data Integrity:**
+   - Implement measures to maintain data integrity, such as data validation and sanitization, to prevent injection attacks (e.g., SQL injection, XSS).
+   - Regularly monitor and audit access logs to detect and respond to any unauthorized access attempts or suspicious activities.
+
+### Mapping of Functional Requirements to Data Storage:
+
+1. **Task Management:**
+   - **Tasks, Task Assignments:** Store task data including descriptions, priorities, deadlines, and status in the Tasks table. Task assignments will link tasks to users, facilitating assignment and tracking.
+   - **Users:** Store user data including usernames and roles to manage task assignment permissions.
+   
+2. **Collaboration:**
+   - **User Data:** User data will include information about team members, enabling collaboration features such as task assignment and team communication.
+   - **Task Assignments:** Task assignments will link tasks to users, facilitating collaboration by assigning tasks to team members.
+
+3. **Security:**
+   - **User Authentication Data:** Store user authentication data (e.g., usernames, encrypted passwords) in the Users table to authenticate users securely.
+   - **Session Logs:** Store session logs containing user activity information (e.g., login/logout timestamps, actions performed) for security auditing purposes.
