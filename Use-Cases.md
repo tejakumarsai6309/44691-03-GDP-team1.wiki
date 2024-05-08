@@ -187,4 +187,4 @@
 ![Use Case Diagram](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/UseCaseDiagram.png)
 
 ## Modified Use Case
-![Use Case Diagram](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/UseCaseDiagram.png)
+![Use Case Diagram](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/ModifiedUseCaseDiagram.png)
