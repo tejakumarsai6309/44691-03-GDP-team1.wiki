@@ -183,8 +183,8 @@
 - Visual representation of tasks on the calendar.
 - Enhanced planning and organization.
 
-##Initial Use Case
+## Initial Use Case
 ![Use Case Diagram](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/UseCaseDiagram.png)
 
-##Modified Use Case
+## Modified Use Case
 ![Use Case Diagram](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/UseCaseDiagram.png)
