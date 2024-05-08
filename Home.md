@@ -15,3 +15,5 @@
 ## [:gear: Modified Functional Requirements](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Modified-Functional-Requirements)
 
 ## [:bulb: Use Cases](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Use-Cases)
+
+## [🔧 List of Proposed Prototypes](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/List-of-Proposed-Prototypes)
