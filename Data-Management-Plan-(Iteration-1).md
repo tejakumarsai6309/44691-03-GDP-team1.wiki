@@ -7,16 +7,16 @@
 | Username | VARCHAR(50)         | User's chosen username.               |
 | Email    | VARCHAR(100)        | User's email address.                 |
 | Password | VARCHAR(255) (encrypted) | Encrypted password for user authentication. |
-| Role     | ENUM ('Team Leader', 'Team Member') | Role of the user (team leader or team member). |
+| Role     | VARCHAR(100) | Role of the user (team leader or team member). |
 
 ### Tasks Table:
 | Field        | Data Type          | Description                               |
 |--------------|--------------------|-------------------------------------------|
 | Task ID      | INTEGER (Primary Key) | Unique identifier for each task.       |
 | Description  | TEXT               | Description of the task.                  |
-| Priority     | ENUM ('Low', 'Medium', 'High') | Priority level of the task.      |
+| Priority     | VARCHAR(100)  | Priority level of the task.('Low', 'Medium', 'High')     |
 | Deadline     | DATETIME           | Deadline for completing the task.         |
-| Status       | ENUM ('Pending', 'In Progress', 'Completed') | Current status of the task. |
+| Status       | VARCHAR(100)  | Current status of the task. ('Pending', 'In Progress', 'Completed')|
 | Assigned To  | INTEGER (Foreign Key to Users) | User ID of the user to whom the task is assigned. |
 
 ### Task Assignments Table:
