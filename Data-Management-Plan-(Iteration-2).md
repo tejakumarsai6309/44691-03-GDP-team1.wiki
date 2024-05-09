@@ -94,5 +94,6 @@
    - **User Authentication Data:** Store user authentication data (e.g., usernames, encrypted passwords) in the Users table to authenticate users securely.
    - **Session Logs:** Store session logs containing user activity information (e.g., login/logout timestamps, actions performed) for security auditing purposes.
 
+## ER Diagram
 
 ![ER Diagram](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/ERDiagram.jpg)
