@@ -18,4 +18,4 @@
 
 ## [🔧 List of Proposed Prototypes](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/List-of-Proposed-Prototypes)
 
-## [📊 Data Management Plan](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Data-Management-Plan-(Iteration-2))
+## [📊 Data Management Plan](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Data-Management-Plan-Iteration-1-%E2%80%90-Modified)
