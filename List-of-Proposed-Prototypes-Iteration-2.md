@@ -65,17 +65,7 @@ This document describes the taskmaster application prototypes that will be devel
 
 
 
-### 8. TaskMaster Reminder Prototype
-
-**Description:** This prototype helps users stay on top of their tasks by sending them reminders at specified times or intervals.
-
-**Features:**
-- Users can set reminders for important tasks to ensure they don't forget deadlines or commitments.
-- Reminders can be customized with options like date, time, and frequency (e.g., daily, weekly).
-- Users receive notifications when reminders are due, prompting them to take action on their tasks.
-
-
-### 9.Task Management Dashboard
+### 8.Task Management Dashboard
 
 **Description:** The Task Management Dashboard serves as the central hub for users to oversee and manage all tasks within the Task Master web app. It provides a comprehensive overview of task-related information, enabling users to efficiently track progress, prioritize tasks, and allocate resources as needed.
 
