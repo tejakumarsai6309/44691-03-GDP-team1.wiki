@@ -65,5 +65,22 @@ This document describes the taskmaster application prototypes that will be devel
 
 
 
+###9. TaskMaster Reminder Prototype
+
+**Description:** This prototype helps users stay on top of their tasks by sending them reminders at specified times or intervals.
+
+**Features:**
+- Users can set reminders for important tasks to ensure they don't forget deadlines or commitments.
+- Reminders can be customized with options like date, time, and frequency (e.g., daily, weekly).
+- Users receive notifications when reminders are due, prompting them to take action on their tasks.
+
+
+
+
+
+
+
+
+
 
 
