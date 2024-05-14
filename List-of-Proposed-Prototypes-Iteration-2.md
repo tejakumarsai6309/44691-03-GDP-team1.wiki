@@ -65,7 +65,7 @@ This document describes the taskmaster application prototypes that will be devel
 
 
 
-###9. TaskMaster Reminder Prototype
+### 8. TaskMaster Reminder Prototype
 
 **Description:** This prototype helps users stay on top of their tasks by sending them reminders at specified times or intervals.
 
