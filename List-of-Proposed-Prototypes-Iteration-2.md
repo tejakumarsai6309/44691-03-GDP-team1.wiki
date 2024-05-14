@@ -52,3 +52,18 @@ This document describes the taskmaster application prototypes that will be devel
 **Features:**
 - Tasks are visually represented on a calendar, providing a clear overview of upcoming tasks and deadlines.
 - Users can see tasks alongside their deadlines on a calendar, making it easy to plan and schedule them.
+
+
+### 7.  TaskMaster Progress Tracking Prototype
+
+**Description:** This prototype allows users to track the progress of tasks and monitor their completion status.
+
+**Features:**
+-Users can mark tasks as 'in progress,' 'completed,' or 'pending' to track their status.
+-Progress indicators visually represent the completion status of tasks, helping users stay organized.
+-Team members can view each other's progress on shared tasks, facilitating collaboration and accountability.
+
+
+
+
+
