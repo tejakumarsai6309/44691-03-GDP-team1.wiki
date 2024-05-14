@@ -65,7 +65,7 @@ This document describes the taskmaster application prototypes that will be devel
 
 
 
-### 8.Task Management Dashboard
+### 8.Task Management Dashboard prototype
 
 **Description:** The Task Management Dashboard serves as the central hub for users to oversee and manage all tasks within the Task Master web app. It provides a comprehensive overview of task-related information, enabling users to efficiently track progress, prioritize tasks, and allocate resources as needed.
 
