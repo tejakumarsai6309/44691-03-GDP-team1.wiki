@@ -75,6 +75,18 @@ This document describes the taskmaster application prototypes that will be devel
 - Users receive notifications when reminders are due, prompting them to take action on their tasks.
 
 
+### 9.Task Management Dashboard
+
+**Description:** The Task Management Dashboard serves as the central hub for users to oversee and manage all tasks within the Task Master web app. It provides a comprehensive overview of task-related information, enabling users to efficiently track progress, prioritize tasks, and allocate resources as needed.
+
+**Features:**
+- Task Overview: A visually organized display of all tasks, presenting key details such as status, priority, due dates, and assigned users in a clear and concise manner.
+- Customizable Views: Options to customize the dashboard view based on user preferences, allowing for personalized layouts and arrangements of task cards.
+- Filtering and Sorting: Functionality to filter tasks based on criteria such as status, priority, due dates, and assigned users, facilitating targeted navigation and focused task management.
+- Task Summary Statistics: Summary statistics and charts displaying key metrics such as task completion rates, overdue tasks, and distribution of tasks by status and priority, offering insights into task performance and workload distribution.
+- Quick Actions: Convenient shortcuts and quick actions (e.g., mark as complete, edit task details, assign to user) available directly from the dashboard, minimizing the need for navigating to individual task pages.
+
+
 
 
 
