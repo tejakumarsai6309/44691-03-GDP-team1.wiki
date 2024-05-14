@@ -22,6 +22,7 @@ Functional Requirements List
 1. The system SHOULD Synchronize task data across platforms in real-time to ensure consistency.
 2. The system SHOULD Track the progress of tasks throughout their lifecycle.
 3. The system SHOULD send email notifications to users for password resetting.
+4. The system SHOULD store the sessions information and its timestamp for user authentication.
 
 **Optional Requirements:**
 
