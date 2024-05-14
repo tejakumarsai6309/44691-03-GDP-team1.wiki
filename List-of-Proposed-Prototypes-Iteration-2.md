@@ -59,9 +59,9 @@ This document describes the taskmaster application prototypes that will be devel
 **Description:** This prototype allows users to track the progress of tasks and monitor their completion status.
 
 **Features:**
--Users can mark tasks as 'in progress,' 'completed,' or 'pending' to track their status.
--Progress indicators visually represent the completion status of tasks, helping users stay organized.
--Team members can view each other's progress on shared tasks, facilitating collaboration and accountability.
+- Users can mark tasks as 'in progress,' 'completed,' or 'pending' to track their status.
+- Progress indicators visually represent the completion status of tasks, helping users stay organized.
+- Team members can view each other's progress on shared tasks, facilitating collaboration and accountability.
 
 
 
