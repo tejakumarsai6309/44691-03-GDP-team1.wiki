@@ -1,8 +1,7 @@
-Functional Requirements List
+## Functional Requirements List
 
-**Functional Requirements:**
 
-**Absolute Requirements**
+### **Absolute Requirements**
 1. The system SHALL Create tasks based on user input.
 2. The system SHALL Assign tasks to specific users or teams.
 3. The system SHALL Prioritize tasks according to user-defined criteria.
@@ -17,14 +16,14 @@ Functional Requirements List
 12. The system SHALL store the users actions after logging in. 
 
 
-**Recommended Requirements**
+### **Recommended Requirements**
 
 1. The system SHOULD Synchronize task data across platforms in real-time to ensure consistency.
 2. The system SHOULD Track the progress of tasks throughout their lifecycle.
 3. The system SHOULD send email notifications to users for password resetting.
 4. The system SHOULD store the sessions information and its timestamp for user authentication.
 
-**Optional Requirements:**
+### **Optional Requirements:**
 
 1. The system MAY Set deadlines for tasks based on user input.
 2. The system MAY Send reminders to users about upcoming task deadlines.
