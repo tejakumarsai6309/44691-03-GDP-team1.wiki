@@ -24,4 +24,4 @@
 
 ## [🔧 List of Proposed Prototypes (Iteration 2)](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/List-of-Proposed-Prototypes-Iteration-2)
 
-## [:clipboard: Problem Statement page](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Problem-Statement-(Draft-2))
+## [:clipboard: Problem Statement (Draft 2)](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Problem-Statement-(Draft-2))
