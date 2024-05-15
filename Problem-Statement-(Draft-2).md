@@ -1,4 +1,4 @@
-Problem Statement (Draft 2)
+## **Problem Statement (Draft 2)**
 
 Inventory Management Inefficiencies
 
