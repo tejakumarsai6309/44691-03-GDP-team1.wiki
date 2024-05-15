@@ -21,4 +21,7 @@
 ## [📊 Data Management Plan](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Data-Management-Plan-Iteration-1-%E2%80%90-Modified)
 
 ## [:gear: Functional Requirements (Iteration 2)](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Functional-Requirements-Iteration-2)
+
 ## [🔧 List of Proposed Prototypes (Iteration 2)](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/List-of-Proposed-Prototypes-Iteration-2)
+
+## [:clipboard: Problem Statement page](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Problem-Statement-(Draft-2))
