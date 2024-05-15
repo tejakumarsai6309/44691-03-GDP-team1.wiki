@@ -20,10 +20,10 @@ Because the existing system is not equipped with strong security measures, impor
 
 There are various issues and inefficiencies with the present task management system:
 
-Deadlines that are frequently missed and workflows that are disorderly are caused by poor task organization and unclear roles.
-Decision-making is hampered by uneven data usage resulting from antiquated data handling techniques and the lack of a central repository.
-Increased mistakes, longer job completion times, and lower system reliability are the results of an over-reliance on manual, repetitive procedures and antiquated technologies.
-Inadequate security protocols, such as inadequate user authentication and weak data encryption, jeopardize user privacy and data integrity.
+- Deadlines that are frequently missed and workflows that are disorderly are caused by poor task organization and unclear roles.
+- Decision-making is hampered by uneven data usage resulting from antiquated data handling techniques and the lack of a central repository.
+- Increased mistakes, longer job completion times, and lower system reliability are the results of an over-reliance on manual, repetitive procedures and antiquated technologies.
+- Inadequate security protocols, such as inadequate user authentication and weak data encryption, jeopardize user privacy and data integrity.
 
 ### **Summary**
 
