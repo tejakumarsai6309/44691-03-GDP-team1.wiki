@@ -2,7 +2,7 @@
 
 ## [:busts_in_silhouette: About the Developer's page](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/About-the-Developers)
 
-## [:clipboard: Problem Statement (Draft 1)](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Problem-Statement)
+## [:clipboard: Problem Statement](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Problem-Statement)
 
 ## [:speech_balloon: Client Meeting Minutes](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Client-Meeting-Minutes)
 
