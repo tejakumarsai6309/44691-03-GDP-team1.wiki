@@ -208,24 +208,22 @@
 - Confirmation message after successfully resetting the password.
 - Ability for users to log in with their new password.
 
-### Use Case 11: Reminders and Notifications
-**Accomplish:** Provide users with reminders and notifications to keep them informed about upcoming tasks and changes.
+### Use Case 11: Send Reminders
+**Accomplish:** Provide users with reminders to keep them informed about upcoming tasks and changes.
 
 **Functionality:**
-1. Users can set reminders for important tasks.
-2. Notifications are sent to users for approaching deadlines or task updates.
-3. Reminders and notifications are customizable based on user preferences.
+1. A reminder is sent to users for approaching deadlines or task updates.
 
 **Input:**
 - Selected task.
-- Reminder/notification settings.
+- Reminder settings.
 
 **Input Execution:**
 - Set reminders for selected tasks.
-- Send notifications for approaching deadlines or task updates.
+- Send reminders for approaching deadlines.
 
 **Output:**
-- Notification of upcoming tasks or task updates.
+- Notification of upcoming tasks.
 - Improved task management and time management.
 
 
