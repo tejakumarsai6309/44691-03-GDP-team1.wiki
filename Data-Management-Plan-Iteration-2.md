@@ -44,7 +44,7 @@
 ### Reminder Table:
 | Field        | Data Type               | Description                              |
 |--------------|-------------------------|------------------------------------------|
-| ID           | INTEGER (Primary Key)    | Unique identifier for each reminder.     |
+| rem_ID           | INTEGER (Primary Key)    | Unique identifier for each reminder.     |
 | Task_ID       | INTEGER (Foreign Key)    | Reference to the associated task.        |
 | reminderTime | TIMESTAMP               | Date and time when the reminder is scheduled. |
 
