@@ -106,4 +106,4 @@
 
 ## ER Diagram
 
-![ER Diagram](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/ERDiagram.jpg)
+![ER Diagram](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/ER%20Diagram.png)
