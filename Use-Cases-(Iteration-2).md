@@ -183,6 +183,50 @@
 - Visual representation of tasks on the calendar.
 - Enhanced planning and organization.
 
+### Use Case 10: Forgot Password
+**Accomplish:** Enable users to reset their passwords securely if they have forgotten them.
+
+**Functionality:**
+1. Users initiate the password reset process by clicking on the "Forgot Password" link on the login page.
+2. The system prompts users to enter their registered email address.
+3. Users submit their email address, triggering a password reset email to be sent to their inbox.
+4. The email contains a unique password reset link that expires after a specified period for security purposes.
+5. Users click on the reset link, redirecting them to a password reset page where they can enter a new password.
+6. After submitting the new password, the system verifies and updates it in the database, allowing users to log in with their new credentials.
+
+**Input:**
+- User's registered email address.
+
+**Input Execution:**
+- Initiate password reset process by clicking "Forgot Password" link.
+- Submit email address for password reset.
+- Click on password reset link received in email.
+- Enter and submit new password on password reset page.
+
+**Output:**
+- Password reset email sent to user's inbox.
+- Confirmation message after successfully resetting the password.
+- Ability for users to log in with their new password.
+
+### Use Case 11: Reminders and Notifications
+**Accomplish:** Provide users with reminders and notifications to keep them informed about upcoming tasks and changes.
+
+**Functionality:**
+1. Users can set reminders for important tasks.
+2. Notifications are sent to users for approaching deadlines or task updates.
+3. Reminders and notifications are customizable based on user preferences.
+
+**Input:**
+- Selected task.
+- Reminder/notification settings.
+
+**Input Execution:**
+- Set reminders for selected tasks.
+- Send notifications for approaching deadlines or task updates.
+
+**Output:**
+- Notification of upcoming tasks or task updates.
+- Improved task management and time management.
 
 
 ##  Use Case Diagram
