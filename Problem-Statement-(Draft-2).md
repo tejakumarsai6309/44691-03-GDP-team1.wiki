@@ -16,14 +16,15 @@ Task management efficiency is reduced when antiquated technologies and laborious
 
 Because the existing system is not equipped with strong security measures, important task data is susceptible to hostile assaults and illegal access. Important data may be compromised by inadequate data encryption and shoddy user authentication, endangering user privacy and system integrity.
 
-### **Challenges and Inefficiencies:**
+### **Lack of Prioritization and Tracking:**
 
-There are various issues and inefficiencies with the present task management system:
+- Current methods do not adequately support task prioritization or provide effective tracking mechanisms. Users struggle to prioritize their workload and often rely on personal judgment or rudimentary systems that do not scale well.
+- Tracking task progress and completion is often manual and lacks real-time updates, making it difficult to assess the current status of projects and identify potential bottlenecks.
 
-- Deadlines that are frequently missed and workflows that are disorderly are caused by poor task organization and unclear roles.
-- Decision-making is hampered by uneven data usage resulting from antiquated data handling techniques and the lack of a central repository.
-- Increased mistakes, longer job completion times, and lower system reliability are the results of an over-reliance on manual, repetitive procedures and antiquated technologies.
-- Inadequate security protocols, such as inadequate user authentication and weak data encryption, jeopardize user privacy and data integrity.
+
+### **Deadlines and Reminders Management:**
+
+Setting and managing deadlines and reminders with the current tools is difficult. Users often miss deadlines because there are no automatic reminders, which affects project timelines. Manually setting deadlines and reminders is prone to mistakes, causing missed or incorrect deadlines.
 
 ### **Summary**
 
