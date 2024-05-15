@@ -1,6 +1,6 @@
 ## **Problem Statement (Draft 2)**
 
-Inventory Management Inefficiencies
+###**Inventory Management Inefficiencies**
 
 Users are unable to create, assign, organize, or monitor tasks with the present task management system. This results in a disorganized work environment, unclear roles, and missed deadlines. The workflow becomes disorganized and imprecise when tasks are not assigned or tracked clearly.
 
