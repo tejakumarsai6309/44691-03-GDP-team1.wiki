@@ -4,7 +4,7 @@
 
 Users are unable to create, assign, organize, or monitor tasks with the present task management system. This results in a disorganized work environment, unclear roles, and missed deadlines. The workflow becomes disorganized and imprecise when tasks are not assigned or tracked clearly.
 
-Data Management Challenges
+### **Data Management Challenges:**
 
 Important information is hard to find because of the client's antiquated and ineffective data processing techniques. Inefficient use of data and discrepancies result from the lack of a centralized data repository. The company's capacity for wise decision-making and peak performance is hampered by this disarray.
 
