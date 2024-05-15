@@ -18,7 +18,12 @@ Because the existing system is not equipped with strong security measures, impor
 
 ### **Challenges and Inefficiencies:**
 
-Numerous issues and inefficiencies plague the client's current task management system. Poor job organization can lead to confusion and missed deadlines, and antiquated data handling techniques might impede effective data utilization and decision-making. Furthermore, reliance on antiquated technologies and manual processes raises error rates and lowers reliability. Lastly, the system's weak security features leave it open to hacker attacks and data leaks. Together, these problems make it difficult to be productive and run operations effectively, which emphasizes the necessity for a thorough redesign.
+There are various issues and inefficiencies with the present task management system:
+
+Deadlines that are frequently missed and workflows that are disorderly are caused by poor task organization and unclear roles.
+Decision-making is hampered by uneven data usage resulting from antiquated data handling techniques and the lack of a central repository.
+Increased mistakes, longer job completion times, and lower system reliability are the results of an over-reliance on manual, repetitive procedures and antiquated technologies.
+Inadequate security protocols, such as inadequate user authentication and weak data encryption, jeopardize user privacy and data integrity.
 
 ### **Summary**
 
