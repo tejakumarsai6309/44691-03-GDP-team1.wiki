@@ -102,3 +102,11 @@ INSERT INTO Reminder (rem_ID, Task_ID, reminderTime) VALUES
 
 5. **Verify the Data**:
    Run SELECT queries to confirm that the data has been successfully entered into the tables following the execution of the SQL queries. 
+   ```sql
+SELECT * FROM Users;
+SELECT * FROM Tasks;
+SELECT * FROM TaskAssignments;
+SELECT * FROM Sessions;
+SELECT * FROM Logs;
+SELECT * FROM Reminder;
+   ```
