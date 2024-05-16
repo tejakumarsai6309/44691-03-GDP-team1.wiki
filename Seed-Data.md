@@ -10,6 +10,7 @@
    Once the database is created, switch to it using the appropriate command.
    ```sql
    USE dummy_database;
+
 4. **Run the SQL Queries**:
    Copy the SQL queries that are supplied in order to create tables and input sample data. Copy and paste these into your database interface, then run each one individually. As a result, the required tables will be generated and filled with sample data.
 ```sql
