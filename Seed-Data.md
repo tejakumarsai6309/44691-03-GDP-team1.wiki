@@ -98,3 +98,6 @@ CREATE TABLE Reminder (
 INSERT INTO Reminder (rem_ID, Task_ID, reminderTime) VALUES
 (1, 1, '2024-05-30 10:00:00'),
 (2, 2, '2024-05-18 09:00:00');
+
+5. **Verify the Data**:
+   Run SELECT queries to confirm that the data has been successfully entered into the tables following the execution of the SQL queries. 
