@@ -2,4 +2,4 @@
 
 ## [:busts_in_silhouette: About the Developer's page](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/About-the-Developers)
 
-## [:clipboard: Problem Statement (Draft 2)](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Problem-Statement-(Draft-2))
+## [:clipboard: Problem Statement](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Problem-Statement-(Draft-2))
