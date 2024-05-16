@@ -1,4 +1,4 @@
-## [Project Information](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Project-Information/_edit)
+## [Project Information](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Project-Information)
 
 ## [Project Design](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Design)
 
