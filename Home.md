@@ -29,3 +29,5 @@
 ## [📊 Data Management Plan (Iteration 2)](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Data-Management-Plan-Iteration-2)
  
 ## [:clipboard: Problem Statement (Draft 2)](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Problem-Statement-(Draft-2))
+
+## [Software requirements specification-(SRS)](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Software-requirements-specification-(SRS))
