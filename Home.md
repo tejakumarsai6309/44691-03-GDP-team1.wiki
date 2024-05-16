@@ -1,31 +1,7 @@
-# Welcome to the 44691-03-GDP-team1
+## [Project Information](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Project-Information/_edit)
 
-## [:busts_in_silhouette: About the Developer's page](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/About-the-Developers)
+## [Project Design](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Design)
 
-## [:clipboard: Problem Statement](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Problem-Statement)
+## [Meeting-Minutes](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Meeting-Minutes)
 
-## [:speech_balloon: Client Meeting Minutes](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Client-Meeting-Minutes)
-
-## [:scroll: Project Charter](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Project-Charter)
-
-## [:gear: Functional Requirements](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Functional-Requirements-List)
-
-## [:chart_with_upwards_trend: Non-Functional Requirements](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Non%E2%80%90functional-Requirements-List)
-
-## [:gear: Modified Functional Requirements](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Modified-Functional-Requirements)
-
-## [:bulb: Use Cases](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Use-Cases)
-
-## [🔧 List of Proposed Prototypes](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/List-of-Proposed-Prototypes)
-
-## [📊 Data Management Plan](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Data-Management-Plan-Iteration-1-%E2%80%90-Modified)
-
-## [:gear: Functional Requirements (Iteration 2)](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Functional-Requirements-Iteration-2)
-
-## [🔧 List of Proposed Prototypes (Iteration 2)](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/List-of-Proposed-Prototypes-Iteration-2)
-
-## [:bulb: Use Cases (Iteration 2)](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Use-Cases-(Iteration-2)) 
-
-## [📊 Data Management Plan (Iteration 2)](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Data-Management-Plan-Iteration-2)
-
-## [:clipboard: Problem Statement (Draft 2)](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Problem-Statement-(Draft-2))
+## [Development](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Development)
