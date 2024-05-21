@@ -20,19 +20,11 @@
 
 ## 3. Specific questions asked (and who asked them)
 
-- **Harichaithanya Kotapati**
-
-  
-- **Teja Kumar Muppala**
-
-  
-- **Manichandra Kuntala**
-
-  
-- **LaxmiNarayana Yadav Pakanati**
-
-  
-- **Vaishnavi Inturi**
+- **Harichaithanya Kotapati:** What kind of assumptions do we need to make while preparing for the budget?
+- **Teja Kumar Muppala:** Can we include some of the new technologies like transformers in the Research Project Proposal?
+- **Manichandra Kuntala:** Can we include ethical considerations that are attentive to cultural sensitivities, recognizing and respecting diversity?
+- **LaxmiNarayana Yadav Pakanati:** What is the count of labor we need to assume while preparing for the budget?
+- **Vaishnavi Inturi:** What is the preferable age of articles that are referred to?
 
 
 ## 4. Specific answers given 
