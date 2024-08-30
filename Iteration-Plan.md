@@ -10,7 +10,7 @@
 ## New Tasks for This Iteration
 | Task | Assigned To | Verification |
 |------|-------------|--------------|
-| Set up Spring Boot project | Hari Chaithanya Kotapati | Successful creation of a new Spring Boot project |
+| Create basic task creation form  | Hari Chaithanya Kotapati | The form is displayed correctly and accepts user input. |
 | Design the Basic Forms Using Html | Teja Kumar Muppala | Form is rendered correctly when accessed via the Spring Boot application. |
 | Create a Login/SignUp Page | Vaishnavi Inturi | These pages were rendered when the application is started and accessed these endpoints |
 | Set up Spring Boot project | Laxminaryana Pakanati | Spring boot application is started successfully in the dedicated port number |
