@@ -18,7 +18,7 @@
 | Hari Chaithanya Kotapati | Create basic task creation form  | The form is displayed correctly and accepts user input. |
 | Teja Kumar Muppala  | Design the Forms for other pages Using Html | Forms are rendered correctly when accessed via the Spring Boot application. |
 | Vaishnavi Inturi | Create a Login/SignUp Page | These pages were rendered when the application is started and accessed these endpoints |
-| Laxminaryana Pakanati | Create a Users and assign their roles | Verify by checking the User table and Roles table respectively |
+| Laxminaryana Pakanati | Create a Users and assign their roles in the database | Verify by checking the User table and Roles table respectively |
 | ManiChandra Kuntala | Create basic HTML template using Thymeleaf for a clean and intuitive user interface | Verify by checking the layout on multiple devices and browsers. |
 
 ## Concrete plan
