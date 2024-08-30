@@ -35,3 +35,5 @@
 ## [Seed data](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Seed-Data)
 
 ## [:speech_balloon: Client Meeting Minutes II](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Client-Meeting-Minutes-2)
+
+## [Iteration Plan](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Iteration-Plan)
