@@ -38,4 +38,4 @@
 
 ## [Iteration Plan](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Iteration-Plan)
 
-## [Iteration Plan](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Iteration-Plan)
+## [Client Meeting](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Client-Meeting)
