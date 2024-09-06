@@ -25,4 +25,3 @@
 - We will check each task by reviewing the code, testing the app, and making sure everything works as expected.
 - Team members will show their finished tasks at the next meeting.
 - We'll also confirm the functionality of each task during the meeting.
-```
