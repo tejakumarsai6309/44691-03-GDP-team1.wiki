@@ -42,5 +42,5 @@
 
 ## [Iteration Plan week03](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Iteration-Plan-Week03)
 
-## [:speech_balloon: Client Meeting Minutes 2](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Client-Meeting-Minutes-II)
+## [:speech_balloon: Client Meeting Minutes II](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Client-Meeting-Minutes-II)
 
