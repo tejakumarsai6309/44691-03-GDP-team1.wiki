@@ -52,7 +52,7 @@
 
 ## [Iteration Plan week07](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Iteration-Plan-Week-07)
 
-## [Iteration Plan week09](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Iteration-Plan-Week-09-%E2%80%90-Group-1-GDP)
+## [Iteration Plan week09](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Iteration-Plan-Week-09)
 
 
 
