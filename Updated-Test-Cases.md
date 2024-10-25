@@ -130,9 +130,9 @@ The deliverables for the testing phase will cover each functional requirement wi
 
 ## Task Management
 
-| **Requirement** | **Test Case Description**                   | **Test Type** | **Person Responsible**    | **Completed**          |
-|-----------------|---------------------------------------------|---------------|---------------------------|------------------------|
-| FR 1.1          | Create tasks with valid input               | Unit          | Laxmi Naryana Pakanati     | November 10, 2024      |
+| **Requirement** | **Test Case Description**                   | **Test Type** | **Person Responsible**    | **Completed**          | **Test Case Sheet**          |
+|-----------------|---------------------------------------------|---------------|---------------------------|------------------------|------------------------|
+| FR 1.1          | Create tasks with valid input               | Unit          | Laxmi Naryana Pakanati     | November 10, 2024      |[Functional Requirements - Iteration 2](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Functional-Requirements-Iteration-2) |
 | FR 1.2          | Assign tasks to users and teams             | Integration   | Teja Kumar                 | November 15, 2024      |
 | FR 1.3          | Prioritize tasks                            | Unit          | Hari Chaithanya            | November 18, 2024      |
 | FR 3.3          | Display tasks and deadlines in a calendar view | UI          | Vaishnavi Inturi           | November 22, 2024      |
