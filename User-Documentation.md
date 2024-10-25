@@ -67,13 +67,21 @@
 - Click on the **Calendar** in the navbar to view tasks in a calendar format.  
 - Tasks are displayed based on their due dates, organized by month.  
 
+ ![Calendar View](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/final_submission/demo/Calander%20view.jpg)
+
 ---
 
 ## Assign Tasks to Users  
 - Click on the **Assign Tasks** button in the navbar.  
 - The system displays a list of available users.  
+ ![Assign Task](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/final_submission/demo/Task%20assignement.jpg)
+
 - Select the appropriate user to assign a task.  
+
+ ![Assign Task to User](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/final_submission/demo/Tasks%20assigned%20to%20user.jpg)
+
 - Users can assign or unassign tasks by clicking the **Assign** or **Unassign** buttons, respectively.  
+
 
 ---
 
@@ -82,11 +90,16 @@
 - Users can track their number of **Pending Tasks** and view their **Progress**.  
 - Task insights are displayed based on the tasks assigned to particular users.  
 
+ ![Dashboard](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/final_submission/demo/Dashboard.jpg)
+
 ---
 
 ## View Task  
 - Click on a **Task** to view its details.  
-- Users can collaborate by adding comments to the task.  
+- Users can collaborate by adding comments to the task. 
+ 
+ ![View Task](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/final_submission/demo/View%20Task.jpg)
+
 - Click on the **Comment** button to add work notes to the task.  
 
 ---
@@ -96,8 +109,13 @@
 - Click on the **Delete** button to remove a user from the system.  
 - The user list displays each user's **Pending Tasks** and **Completed Tasks** with progress.  
 
+![UserList](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/final_submission/demo/User%20list.jpg)
+
 ---
 
 ## Profile Page  
 - Click on the **Profile** button to open the profile page.  
 - Users can view their profile information and the tasks assigned to them.  
+
+![Profile](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/final_submission/demo/Profile%20page.jpg)
+
