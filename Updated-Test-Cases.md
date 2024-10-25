@@ -143,23 +143,23 @@ The deliverables for the testing phase will cover each functional requirement wi
 
 | **Requirement** | **Test Case Description**                   | **Test Type** | **Person Responsible**    | **Completed**          |**Test Case Sheet**          |
 |-----------------|---------------------------------------------|---------------|---------------------------|------------------------|------------------------|
-| FR 2.1          | Authenticate user with correct credentials  | Unit          | Laxmi Naryana Pakanati     | October 30, 2024       |[Test Case07](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase01.xlsx) |
-| FR 2.2          | Ensure password encryption is applied       | Unit          | Vaishnavi Inturi           | November 5, 2024       |[Test Case08](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase01.xlsx) |
-| FR 2.3          | Validate password reset workflow            | Integration   | Teja Kumar                 | November 7, 2024       |[Test Case09](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase01.xlsx) |
-| FR 4.4          | Log user actions after successful authentication | Integration | Laxmi Naryana Pakanati     | November 12, 2024      |[Test Case10](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase01.xlsx) |
+| FR 2.1          | Authenticate user with correct credentials  | Unit          | Laxmi Naryana Pakanati     | October 30, 2024       |[Test Case07](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase07.xlsx) |
+| FR 2.2          | Ensure password encryption is applied       | Unit          | Vaishnavi Inturi           | November 5, 2024       |[Test Case08](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase08.xlsx) |
+| FR 2.3          | Validate password reset workflow            | Integration   | Teja Kumar                 | November 7, 2024       |[Test Case09](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase09.xlsx) |
+| FR 4.4          | Log user actions after successful authentication | Integration | Laxmi Naryana Pakanati     | November 12, 2024      |[Test Case10](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase10.xlsx) |
 
 ## User Interface and Navigation
 
 | **Requirement** | **Test Case Description**                   | **Test Type** | **Person Responsible**    | **Completed**          |**Test Case Sheet**          |
 |-----------------|---------------------------------------------|---------------|---------------------------|------------------------|------------------------|
-| FR 3.1          | Verify main UI elements render correctly    | UI            | Hari Chaithanya            | October 28, 2024       |[Test Case11](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase01.xlsx) |
-| FR 3.2          | Test filtering and searching functionality  | UI            | Vaishnavi Inturi           | November 3, 2024       |[Test Case12](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase01.xlsx) |
-| FR 3.4          | Test task collaboration by adding comments  | Integration   | Teja Kumar                 | November 6, 2024       |[Test Case13](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase01.xlsx) |
+| FR 3.1          | Verify main UI elements render correctly    | UI            | Hari Chaithanya            | October 28, 2024       |[Test Case11](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase11.xlsx) |
+| FR 3.2          | Test filtering and searching functionality  | UI            | Vaishnavi Inturi           | November 3, 2024       |[Test Case12](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase12.xlsx) |
+| FR 3.4          | Test task collaboration by adding comments  | Integration   | Teja Kumar                 | November 6, 2024       |[Test Case13](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase13.xlsx) |
 
 ## Data Security and Synchronization
 
 | **Requirement** | **Test Case Description**                   | **Test Type** | **Person Responsible**    | **Completed**          |**Test Case Sheet**          |
 |-----------------|---------------------------------------------|---------------|---------------------------|------------------------|------------------------|
-| FR 2.4          | Test data encryption and secure storage     | Unit          | Laxmi Naryana Pakanati     | November 1, 2024       |[Test Case14](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase01.xlsx) |
-| FR 4.5          | Verify real-time data synchronization       | Integration   | Hari Chaithanya            | November 4, 2024       |[Test Case15](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase01.xlsx) |
-| FR 4.6          | Validate session storage and timestamps     | Unit          | Teja Kumar                 | November 8, 2024       |[Test Case16](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase01.xlsx) |
+| FR 2.4          | Test data encryption and secure storage     | Unit          | Laxmi Naryana Pakanati     | November 1, 2024       |[Test Case14](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase14.xlsx) |
+| FR 4.5          | Verify real-time data synchronization       | Integration   | Hari Chaithanya            | November 4, 2024       |[Test Case15](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase15.xlsx) |
+| FR 4.6          | Validate session storage and timestamps     | Unit          | Teja Kumar                 | November 8, 2024       |[Test Case16](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase16.xlsx) |
