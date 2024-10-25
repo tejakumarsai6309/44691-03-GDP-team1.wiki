@@ -60,3 +60,6 @@
 
 ## [User Documentation](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/User-Documentation)
 
+## [Updated Test Plan](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Updated-Test-Cases)
+
+
