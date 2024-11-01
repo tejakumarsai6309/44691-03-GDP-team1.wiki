@@ -1,4 +1,3 @@
-# Developer Documentation for Task Management Application
 
 ## Project Overview
 This Task Management Application is developed using Spring Boot, Thymeleaf, and MySQL to manage task creation, assignment, prioritization, and user authentication. It emphasizes secure data handling, user role-based access, and task management features.
