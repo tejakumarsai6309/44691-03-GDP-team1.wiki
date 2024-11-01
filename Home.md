@@ -64,7 +64,6 @@
 
 ## [Deployment Documentation 📄](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Deployment-Documentation)
 
-## [Developer Documentation 📄](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Developer-Documentation-for-Task-Management-Application
-)
+## [Developer Documentation 📄](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Developer-Documentation-for-Task-Management-Application)
 
 
