@@ -97,18 +97,16 @@ This test plan ensures the application's core features work as expected, focusin
      - Failed logins: Invalid or missing credentials.
      - Edge cases: Passwords with special characters.
    - **Pass/Fail Criteria**: Successful login with valid credentials, secure password storage.
-User Interface Testing
-•	UI Layout, Navigation, and Role-Specific Views: Verifies that users see appropriate UI elements based on roles.
-•	Test Cases:
-o	General: UI renders correctly for different roles.
-o	Error cases: Missing data fields.
-•	Pass/Fail Criteria: UI elements function as intended for each role.
+3. **User Interface Testing**
+   - **UI Layout, Navigation, and Role-Specific Views**: Verifies that users see appropriate UI elements based on roles.
+   - **Test Cases**:
+     - General: UI renders correctly for different roles.
+     - Error cases: Missing data fields.
+   - **Pass/Fail Criteria**: UI elements function as intended for each role.
 
-4. Data Security and Synchronization Testing
-•	Encryption and Synchronization: Ensures data encryption and real-time updates.
-•	Test Cases:
-o	General: Verify encrypted data storage.
-o	Error cases: Simulate network issues.
-•	Pass/Fail Criteria: Data remains encrypted, and real-time sync works across platforms.
-
-
+4. **Data Security and Synchronization Testing**
+   - **Encryption and Synchronization**: Ensures data encryption and real-time updates.
+   - **Test Cases**:
+     - General: Verify encrypted data storage.
+     - Error cases: Simulate network issues.
+   - **Pass/Fail Criteria**: Data remains encrypted, and real-time sync works across platforms.
