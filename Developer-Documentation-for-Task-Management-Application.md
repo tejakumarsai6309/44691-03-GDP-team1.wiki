@@ -24,3 +24,15 @@ This Task Management Application is developed using Spring Boot, Thymeleaf, and 
 1. **Clone the Project Repository**
    ```bash
    git clone <repository-url>
+### Open in Eclipse
+1. Launch Eclipse and select `File > Import > Maven > Existing Maven Projects`.
+2. Browse to the project directory and import it.
+
+### Configure the MySQL Database
+1. Open `application.properties` in the `src/main/resources` directory.
+2. Modify the following properties to use your local database credentials:
+   ```properties
+   spring.datasource.url=jdbc:mysql://localhost:3306/task_management_db
+   spring.datasource.username=yourUsername
+   spring.datasource.password=yourPassword
+   spring.jpa.hibernate.ddl-auto=update
