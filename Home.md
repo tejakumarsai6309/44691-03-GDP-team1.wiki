@@ -62,4 +62,6 @@
 
 ## [Updated Test Plan](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Updated-Test-Cases)
 
+## [Deployment Documentation 📄](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Deployment-Documentation)
+
 
