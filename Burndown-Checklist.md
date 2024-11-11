@@ -9,13 +9,12 @@
 
 | Requirement | Test Case Description                                      | Test Type            | Test Source   |
 |-------------|-------------------------------------------------------------|----------------------|---------------|
-| FR 1.1      | Create tasks with valid input                               | Unit testing         | TestCase01    |
-| FR 1.3      | Prioritize tasks                                            | Unit testing         | TestCase03    |
-| FR 1.4      | Authenticate user with correct credentials                  | Unit testing         | TestCase07    |
-| FR 1.10     | Ensure password encryption is applied during storage        | Unit testing         | TestCase08    |
-| FR 1.12     | Log user actions after successful authentication            | Unit testing         | TestCase10    |
-| FR 1.7      | Test filtering and searching functionality for tasks        | Automated UI testing | TestCase12    |
-
+| FR 1.1      | Create tasks with valid input                               | Unit testing         | [Test Case01](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase01.xlsx) |
+| FR 1.3      | Prioritize tasks                                            | Unit testing         | [Test Case03](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase03.xlsx) |
+| FR 1.4      | Authenticate user with correct credentials                  | Unit testing         | [Test Case07](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase07.xlsx) |
+| FR 1.10     | Ensure password encryption is applied during storage        | Unit testing         | [Test Case08](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase08.xlsx) |
+| FR 1.12     | Log user actions after successful authentication            | Unit testing         | [Test Case10](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase10.xlsx) |
+| FR 1.7      | Test filtering and searching functionality for tasks        | Automated UI testing | [Test Case12](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase12.xlsx) |
 ## Completed (Has tests but needs more tests or fixes)
 - Assign tasks to specific users or teams.
 - Allow team members to collaborate on tasks by sharing updates and comments.
@@ -24,10 +23,10 @@
 
 | Requirement | Test Case Description                                      | Test Type    | Test Source   |
 |-------------|-------------------------------------------------------------|--------------|---------------|
-| FR 1.2      | Assign tasks to users and teams                             | Unit testing | TestCase02    |
-| FR 3.1      | Set deadlines for tasks                                     | Unit testing | TestCase05    |
-| FR 1.9      | Test task collaboration by adding comments and updates      | Unit testing | TestCase13    |
-| FR 1.11     | Validate password reset workflow                            | Unit testing | TestCase09    |
+| FR 1.2      | Assign tasks to users and teams                             | Unit testing | [Test Case02](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase02.xlsx) |
+| FR 3.1      | Set deadlines for tasks                                     | Unit testing | [Test Case05](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase05.xlsx) |
+| FR 1.9      | Test task collaboration by adding comments and updates      | Unit testing | [Test Case13](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase13.xlsx) |
+| FR 1.11     | Validate password reset workflow                            | Unit testing | [Test Case09](https://github.com/tejakumarsai6309/44691-03-GDP-team1/blob/main/Test%20Cases/TestCase09.xlsx) |
 
 ## Completed (Untestable)
 - Provide a clean and intuitive user interface for easy navigation and task management.
