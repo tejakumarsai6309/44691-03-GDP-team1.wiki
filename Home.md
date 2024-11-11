@@ -66,6 +66,6 @@
 
 ## [Developer Documentation 📄](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Developer-Documentation-for-Task-Management-Application)
 
-## [Burndown Checklist](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Burndown-Checklista)
+## [Burndown Checklist](https://github.com/tejakumarsai6309/44691-03-GDP-team1/wiki/Burndown-Checklist)
 
 
